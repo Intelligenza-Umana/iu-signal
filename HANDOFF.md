@@ -1,5 +1,8 @@
 # Handoff — 2026-11-29
 
+## Synthetic fixture contribution (pending review)
+Founder authorized issue #2. Added research/fixtures/editorial-v1.json, README and optional Python standard-library integrity validator. Verified JSON roundtrip, 40 unique identifiers, cross-references, eight source excerpts, syndicated copy, same-person alias, whitespace-only change and 12 proposed scenarios Q1–Q4 with JavaScript checks before writing; fetched JSON back and verified parsing, case count and excerpt links. Python script itself not executed; no candidate system tested. Synthetic inputs and expected outcomes are not production schema or final policy. PR review required; no architecture selected. PR #8 remains separate.
+
 Owner requested a documentation-first bootstrap. Initial main contained README and Apache-2.0 LICENSE; no application code. This proposed bootstrap defines product intent, candidate scenarios, design questions, contribution and review process. No stack, schema, public deployment or business rule beyond the human-review principle is approved here. No runtime tests apply. Review the bootstrap PR before treating it as merged; next step is founder-led requirements discussion. Do not describe this as a released product.
 
 ## Product decision 001
