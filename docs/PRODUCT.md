@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication, strict separation of duties, parallel prototype/community strategy and vertical MVP scope accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication, strict separation of duties, parallel prototype/community strategy vertical MVP scope and strict editorial state machine accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -36,6 +36,9 @@ Prototype development and voluntary community formation advance in parallel. Syn
 Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → group event candidates and identify claims manually or with assistance → analyze evidence manually or with AI assistance → independent human evidence review → separate human publication authorization or rejection → authorized publication → correct or retract with history.
 
 The approved direction is deterministic software for enforceable rules, optional AI assistance where useful, and explicit human judgment before consequential editorial decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
+
+## Editorial lifecycle (accepted)
+A strict state machine governs editorial transitions. Each transition requires an allowed current state, authorized actor and satisfied business conditions, with traceable decisions. Invalid transitions must not modify state. The exact states, transition graph and approval scope remain open. Configurable workflows are outside the MVP. See [ADR-011](decisions/ADR-011-editorial-state-machine.md).
 
 ## Vertical MVP scope (accepted)
 The first MVP includes a manual editorial workflow, event/claim and evidence management, separated roles, review, demonstrative publication, approved-source RSS ingestion and optional AI assistance. Deliver the manual workflow first, then add RSS and one replaceable AI integration. Automatic source discovery, externally offered public APIs and advanced analytics are deferred. Real publication remains separately gated. See [ADR-010](decisions/ADR-010-vertical-mvp.md).
