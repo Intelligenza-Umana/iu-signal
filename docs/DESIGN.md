@@ -1,6 +1,6 @@
 # Domain and architecture exploration
 
-Status: open, no implementation contract. See [initial comparative architecture research](ARCHITECTURE_RESEARCH.md) for existing systems, patterns and architecture candidates; no architecture selected.
+Status: open, no implementation contract. See [comparative architecture research and evaluation plan](ARCHITECTURE_RESEARCH.md) for existing systems, patterns and architecture candidates; no architecture selected.
 
 Candidate domain vocabulary: SourceCandidate, SourceAuthorization, Source, SourceItem, EventCandidate, Claim, Evidence, AnalysisRun, EditorialReview, PublicationRevision. These are discussion terms, not approved entities, tables or classes.
 
