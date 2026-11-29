@@ -4,3 +4,6 @@ Owner requested a documentation-first bootstrap. Initial main contained README a
 
 ## Product decision 001
 Founder explicitly selected option C: independent editorial platform plus IU public portal as the first implementation. Recorded ADR-001, updated README, product brief and decision index. Audience, coverage, architecture, tenancy and commercial model remain open. Next: decide initial editorial coverage. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 002
+Founder selected C: extensible platform, initial IU portal restricted to science and technology. Recorded ADR-002 and aligned README, product brief and decision index. Initial audience, taxonomy, specific prototype topic, sources and implementation remain open. Next: identify the primary editorial audience/user need. Documentation-only; no runtime tests apply. PR #1 remains open.
