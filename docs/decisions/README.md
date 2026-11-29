@@ -24,6 +24,8 @@
 
 - [ADR-012 — Conditional revisions and approval validity](ADR-012-conditional-revisions.md) — Accepted by founder.
 
-No technical architecture ADR is accepted yet. The founder's agreed direction is a documentation-first, independently usable software product with human review of consequential AI-assisted decisions. This is not a choice of stack or schema.
+- [ADR-013 — Hybrid validation of editorial changes](ADR-013-hybrid-change-validation.md) — Accepted by founder.
+
+No technical architecture ADR is accepted yet. See [initial architecture research](../ARCHITECTURE_RESEARCH.md). The founder's agreed direction is a documentation-first, independently usable software product with human review of consequential AI-assisted decisions. This is not a choice of stack or schema.
 
 Use [TEMPLATE.md](TEMPLATE.md) for proposed decisions. Number records when created, preserve rejected and superseded alternatives, link issue/PR and record explicit approval. Contributors can challenge proposals. Do not silently convert a suggestion into an accepted decision.
