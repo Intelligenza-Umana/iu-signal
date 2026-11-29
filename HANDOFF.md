@@ -13,3 +13,6 @@ Founder selected C: multi-level audience with accessible information, technical 
 
 ## Product decision 004
 Founder selected C: hybrid source acquisition, with automated source proposals and mandatory human authorization before routine ingestion. Source authorization does not approve content. Recorded ADR-004 and aligned product brief, design questions and decision index. Specific sources, discovery mechanism, authorization and revocation rules remain open. Next: define the unit of editorial analysis and publication. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 005
+Founder selected C: event-based grouping with claim-level evidence. Recorded ADR-005 and aligned product brief, design, verification and decision index. Claim statuses, evidence criteria, grouping rules, schema and implementation remain open. Next: define responsibilities of deterministic processing, AI assistance and human review. Documentation-only; no runtime tests apply. PR #1 remains open.
