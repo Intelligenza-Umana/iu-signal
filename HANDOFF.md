@@ -34,3 +34,6 @@ Founder selected B: incremental vertical MVP, starting with the manual workflow 
 
 ## Product decision 011
 Founder selected B: strict editorial state machine with guarded, authorized, auditable transitions. Recorded ADR-011 and aligned product brief, design, verification and decision index. Exact state graph, revision scope, approval invalidation, concurrency and implementation remain open. Next: define revision and approval binding. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 012
+Founder selected C: conditional revisions, with minor changes potentially retaining approval and substantial changes requiring renewed review and authorization. Recorded ADR-012 and aligned product brief, design, verification and decision index. Minor-change classification rules, authority, approval carry-forward and exact revision model remain open; conservative safeguards are proposals. Next: define who may authorize the minor-change path. Documentation-only; no runtime tests apply. PR #1 remains open.
