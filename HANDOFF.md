@@ -25,3 +25,6 @@ Founder selected C: risk-proportionate publication with explicit uncertainty and
 
 ## Product decision 008
 Founder selected B: strict separation of duties, with distinct roles held by different people. Recorded ADR-008 and aligned product brief, design, verification and decision index. Real publication cannot be completed by one operator; role matrix, identity assurance and staffing remain open. Next: decide initial prototype and staffing approach without weakening production gates. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 009
+Founder selected C: parallel prototype development and voluntary community formation. Recorded ADR-009 and aligned product brief, roadmap, verification and decision index. Live publication remains gated on distinct authorized people and reviewed readiness. No collaborators assigned or contacted; staffing and launch criteria remain open. Next: choose the smallest end-to-end prototype scope. Documentation-only; no runtime tests apply. PR #1 remains open.
