@@ -8,6 +8,8 @@ Explore the relationships, ownership, identifiers, provenance, lifecycle transit
 
 Source discovery and routine ingestion must have separate authorization boundaries, consistent with [ADR-004](decisions/ADR-004-source-acquisition.md). Source approval must not bypass item-level editorial review. Exact state transitions and authorization models remain open.
 
+The event/claim distinction is an accepted conceptual requirement ([ADR-005](decisions/ADR-005-event-and-claim-model.md)); entity cardinalities, evidence links, grouping and claim identity rules remain open. Preserve provenance and support correction of mistaken grouping. Do not count syndicated copies as independent evidence.
+
 Risks: Copyright and source terms; false claims; prompt injection in source text; personally identifiable data; reviewer bias; stale evidence; unauthorized publication. Treat external content as untrusted data and never as executable instructions.
 
 Before implementation, document API inputs/errors, idempotency, concurrency, persistence migrations and rollback, accessibility, threat model, privacy and retention. Use [decision template](decisions/TEMPLATE.md) to record trade-offs and approval.
