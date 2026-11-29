@@ -11,6 +11,7 @@
 | docs/ARCHITECTURE_RESEARCH.md | Preliminary sector research and architecture alternatives |
 | docs/ROADMAP.md | Milestones and candidate tasks |
 | docs/VERIFICATION.md | Proposed test strategy |
+| research/fixtures/ | Synthetic research inputs, scenario expectations and fixture-only validation |
 | docs/decisions/ | Decision history and template |
 | docs/DEFINITION_OF_DONE.md | Review checklist |
 | .github/ | Issue and PR templates |
