@@ -7,3 +7,6 @@ Founder explicitly selected option C: independent editorial platform plus IU pub
 
 ## Product decision 002
 Founder selected C: extensible platform, initial IU portal restricted to science and technology. Recorded ADR-002 and aligned README, product brief and decision index. Initial audience, taxonomy, specific prototype topic, sources and implementation remain open. Next: identify the primary editorial audience/user need. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 003
+Founder selected C: multi-level audience with accessible information, technical depth and inspectable evidence. Recorded ADR-003 and aligned README, product brief and decision index. Reading-layer interface, precise personas, first prototype topic, sources and implementation remain open. Next: decide source acquisition policy. Documentation-only; no runtime tests apply. PR #1 remains open.
