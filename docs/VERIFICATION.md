@@ -2,7 +2,7 @@
 
 No application or runnable test suite exists. Use synthetic fixtures before connecting external data. For the agreed vertical slice, specify expected and actual results, commands, versions and limitations.
 
-- Domain tests: normal, invalid, duplicate, contradictory and unknown cases as relevant.
+- Domain tests: normal, invalid, duplicate, contradictory and unknown cases as relevant. For the event/claim model, propose fixtures for related and unrelated items, conflicting claims, syndicated copies, insufficient evidence and reviewer correction of erroneous grouping (ADR-005).
 - Integration tests: persistence, atomic transitions, retries, rollback and idempotency; authorize before reading or writing.
 - AI boundary: malformed, unsupported, unavailable or adversarial input/output cannot bypass deterministic rules or human review.
 - Workflow tests: unauthorized approval denied; rejected and pending items cannot be published or executed; changes to approved evidence require appropriate re-review.
