@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model and optional AI accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI and risk-proportionate publication accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -22,6 +22,9 @@ Group related source items by event and distinguish the individual claims and re
 
 ## AI and human authority (accepted)
 AI assistance is optional and replaceable; the core editorial workflow has a manual path without an AI provider. Deterministic software enforces rules, authorization and publication gates. AI suggestions remain untrusted until reviewed. Authorized human approval is required for publication regardless of AI use. See [ADR-006](decisions/ADR-006-optional-ai-and-human-authority.md).
+
+## Publication and uncertainty (accepted)
+Publication eligibility depends on the nature of the claim, available evidence and potential harm. Uncertainty must be disclosed where publication is permitted; disclosure alone does not justify every publication. Higher-risk claims may require stronger evidence or be withheld. Authorized human approval remains mandatory. Exact risk rules and assessment statuses are open. See [ADR-007](decisions/ADR-007-risk-proportionate-publication.md).
 
 ## Proposed workflow
 Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → group event candidates and identify claims manually or with assistance → analyze evidence manually or with AI assistance → human editorial review → publish or reject → correct or retract with history.
