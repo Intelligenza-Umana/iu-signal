@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience hybrid source acquisition and event/claim information model accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model and optional AI accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -20,10 +20,13 @@ Routine acquisition uses human-authorized sources. Automated discovery may propo
 ## Information model (accepted)
 Group related source items by event and distinguish the individual claims and relevant evidence. Preserve provenance and disagreements; grouping and claim extraction do not constitute verification. The status vocabulary, grouping rules and evidence criteria remain open. See [ADR-005](decisions/ADR-005-event-and-claim-model.md).
 
-## Proposed workflow
-Acquire permitted source metadata → normalize and deduplicate → group event candidates and identify claims → apply deterministic filters → optionally analyze evidence with AI → human editorial review → publish or reject → correct or retract with history.
+## AI and human authority (accepted)
+AI assistance is optional and replaceable; the core editorial workflow has a manual path without an AI provider. Deterministic software enforces rules, authorization and publication gates. AI suggestions remain untrusted until reviewed. Authorized human approval is required for publication regardless of AI use. See [ADR-006](decisions/ADR-006-optional-ai-and-human-authority.md).
 
-The approved direction is deterministic software for enforceable rules, AI assistance where useful, and explicit human judgment after AI analysis before consequential decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
+## Proposed workflow
+Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → group event candidates and identify claims manually or with assistance → analyze evidence manually or with AI assistance → human editorial review → publish or reject → correct or retract with history.
+
+The approved direction is deterministic software for enforceable rules, optional AI assistance where useful, and explicit human judgment before consequential editorial decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
 
 ## First vertical slice (proposal)
 A synthetic or appropriately licensed source set on one technical topic; ingest two overlapping reports, record their provenance, surface a contradiction, prepare a draft and require an authorized editor to approve or reject it before publication.
