@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication strict separation of duties and parallel prototype/community strategy accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication, strict separation of duties, parallel prototype/community strategy and vertical MVP scope accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -37,7 +37,10 @@ Acquire permitted source metadata → normalize and deduplicate → apply determ
 
 The approved direction is deterministic software for enforceable rules, optional AI assistance where useful, and explicit human judgment before consequential editorial decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
 
-## First vertical slice (proposal)
+## Vertical MVP scope (accepted)
+The first MVP includes a manual editorial workflow, event/claim and evidence management, separated roles, review, demonstrative publication, approved-source RSS ingestion and optional AI assistance. Deliver the manual workflow first, then add RSS and one replaceable AI integration. Automatic source discovery, externally offered public APIs and advanced analytics are deferred. Real publication remains separately gated. See [ADR-010](decisions/ADR-010-vertical-mvp.md).
+
+## First vertical slice (proposed acceptance scenario)
 A synthetic or appropriately licensed source set on one technical topic; ingest two overlapping reports, record their provenance, surface a contradiction, prepare a draft and require a distinct reviewer to review the draft and a separate authorized publisher to authorize publication or reject it. A synthetic test may exercise the roles without claiming real independent review.
 
 ## Example scenarios (proposed)
