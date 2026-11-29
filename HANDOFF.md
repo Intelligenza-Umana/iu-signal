@@ -46,3 +46,6 @@ Extended ARCHITECTURE_RESEARCH.md with requirements fit against Superdesk, Drupa
 
 ## Bootstrap consolidation — 2026-11-29
 The founder authorized proceeding with consolidation and community research tasks. The bootstrap PR contains documentation only; the 13 accepted product decisions do not approve an architecture or production release. Checked the PR patch (31 paths before this entry), 83 added relative Markdown link targets, unchanged Apache-2.0 license blob, and review/status metadata: no unresolved local targets, no submitted external reviews or reported commit statuses. No application or runtime suite exists. External research links were not exhaustively audited. Next: consolidate through PR #1 and publish scoped research issues; do not treat research proposals as implementation approval.
+
+## Research backlog established — 2026-11-29
+PR #1 merged via squash into main at c8a937f1d2c40be9ecd39101a6e0b2971ba7f35b. Earlier entries record historical PR status. Issues #2–#7 created after a repository-wide duplicate check; #2 and #3 have good first issue, documentation and help wanted labels; #4–#7 have help wanted. No assignments, experiments or architecture approval. Updated roadmap links; next: collect evidence for Q1–Q4, then evaluate the proposed architecture RFC and remaining quality scenarios. No runtime tests apply.
