@@ -12,6 +12,8 @@ The event/claim distinction is an accepted conceptual requirement ([ADR-005](dec
 
 Risk-proportionate publication is an accepted product requirement ([ADR-007](decisions/ADR-007-risk-proportionate-publication.md)). Distinguish evidence assessment, editorial workflow and publication eligibility; exact status vocabulary, risk dimensions, rules and review thresholds remain open. No arbitrary truth percentage.
 
+Strict separation of editorial duties is an accepted requirement ([ADR-008](decisions/ADR-008-separation-of-duties.md)). Drafting, review and publication authorization must be performed by distinct people; account separation alone does not prove distinct identities. Design role assignment, workflow authorization and prevention of administrator bypass. Missing required participants block real publication. Exact permission matrix and identity assurance remain open.
+
 Risks: Copyright and source terms; false claims; prompt injection in source text; personally identifiable data; reviewer bias; stale evidence; unauthorized publication. Treat external content as untrusted data and never as executable instructions.
 
 Before implementation, document API inputs/errors, idempotency, concurrency, persistence migrations and rollback, accessibility, threat model, privacy and retention. Use [decision template](decisions/TEMPLATE.md) to record trade-offs and approval.
