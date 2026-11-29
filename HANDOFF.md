@@ -10,3 +10,6 @@ Founder selected C: extensible platform, initial IU portal restricted to science
 
 ## Product decision 003
 Founder selected C: multi-level audience with accessible information, technical depth and inspectable evidence. Recorded ADR-003 and aligned README, product brief and decision index. Reading-layer interface, precise personas, first prototype topic, sources and implementation remain open. Next: decide source acquisition policy. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 004
+Founder selected C: hybrid source acquisition, with automated source proposals and mandatory human authorization before routine ingestion. Source authorization does not approve content. Recorded ADR-004 and aligned product brief, design questions and decision index. Specific sources, discovery mechanism, authorization and revocation rules remain open. Next: define the unit of editorial analysis and publication. Documentation-only; no runtime tests apply. PR #1 remains open.
