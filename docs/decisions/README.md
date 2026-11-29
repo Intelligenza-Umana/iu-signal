@@ -4,6 +4,8 @@
 
 - [ADR-002 — Extensible editorial scope](ADR-002-editorial-scope.md) — Accepted by founder.
 
+- [ADR-003 — Multi-level audience and evidence access](ADR-003-audience-and-reading-levels.md) — Accepted by founder.
+
 No technical ADR is accepted yet. The founder's agreed direction is a documentation-first, independently usable software product with human review of consequential AI-assisted decisions. This is not a choice of stack or schema.
 
 Use [TEMPLATE.md](TEMPLATE.md) for proposed decisions. Number records when created, preserve rejected and superseded alternatives, link issue/PR and record explicit approval. Contributors can challenge proposals. Do not silently convert a suggestion into an accepted decision.
