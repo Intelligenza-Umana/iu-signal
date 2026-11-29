@@ -16,3 +16,6 @@ Founder selected C: hybrid source acquisition, with automated source proposals a
 
 ## Product decision 005
 Founder selected C: event-based grouping with claim-level evidence. Recorded ADR-005 and aligned product brief, design, verification and decision index. Claim statuses, evidence criteria, grouping rules, schema and implementation remain open. Next: define responsibilities of deterministic processing, AI assistance and human review. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 006
+Founder selected C: optional, modular and replaceable AI, with a manual editorial path and human authority. Recorded ADR-006 and aligned product brief, design, verification and decision index. Provider interface, fallback UX, cost controls, architecture and detailed permissions remain open. Next: define publication policy for incomplete or contradictory evidence. Documentation-only; no runtime tests apply. PR #1 remains open.
