@@ -10,6 +10,8 @@ Source discovery and routine ingestion must have separate authorization boundari
 
 The event/claim distinction is an accepted conceptual requirement ([ADR-005](decisions/ADR-005-event-and-claim-model.md)); entity cardinalities, evidence links, grouping and claim identity rules remain open. Preserve provenance and support correction of mistaken grouping. Do not count syndicated copies as independent evidence.
 
+Risk-proportionate publication is an accepted product requirement ([ADR-007](decisions/ADR-007-risk-proportionate-publication.md)). Distinguish evidence assessment, editorial workflow and publication eligibility; exact status vocabulary, risk dimensions, rules and review thresholds remain open. No arbitrary truth percentage.
+
 Risks: Copyright and source terms; false claims; prompt injection in source text; personally identifiable data; reviewer bias; stale evidence; unauthorized publication. Treat external content as untrusted data and never as executable instructions.
 
 Before implementation, document API inputs/errors, idempotency, concurrency, persistence migrations and rollback, accessibility, threat model, privacy and retention. Use [decision template](decisions/TEMPLATE.md) to record trade-offs and approval.
