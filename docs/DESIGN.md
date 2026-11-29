@@ -16,6 +16,8 @@ Strict separation of editorial duties is an accepted requirement ([ADR-008](deci
 
 A strict editorial state machine is accepted ([ADR-011](decisions/ADR-011-editorial-state-machine.md)). Enforce transition guards, permissions and separation of duties on the backend, with atomic state changes and traceable decisions. Design the precise state graph, revision/approval scope, concurrency controls and rejection/correction paths before implementation. No library or persistence design selected.
 
+Conditional revisions are accepted ([ADR-012](decisions/ADR-012-conditional-revisions.md)). Design explicit minor/material change classification, traceable approval carry-forward, invalidation of material changes and preservation of reviewed content history. Exact classification authority, revision model, risk restrictions and abbreviated review requirements remain open.
+
 Risks: Copyright and source terms; false claims; prompt injection in source text; personally identifiable data; reviewer bias; stale evidence; unauthorized publication. Treat external content as untrusted data and never as executable instructions.
 
 Before implementation, document API inputs/errors, idempotency, concurrency, persistence migrations and rollback, accessibility, threat model, privacy and retention. Use [decision template](decisions/TEMPLATE.md) to record trade-offs and approval.
