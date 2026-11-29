@@ -28,3 +28,6 @@ Founder selected B: strict separation of duties, with distinct roles held by dif
 
 ## Product decision 009
 Founder selected C: parallel prototype development and voluntary community formation. Recorded ADR-009 and aligned product brief, roadmap, verification and decision index. Live publication remains gated on distinct authorized people and reviewed readiness. No collaborators assigned or contacted; staffing and launch criteria remain open. Next: choose the smallest end-to-end prototype scope. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 010
+Founder selected B: incremental vertical MVP, starting with the manual workflow and adding approved-source RSS and optional AI integration. Recorded ADR-010 and aligned product brief, roadmap, verification and decision index. Automatic source discovery, public external API and advanced analytics deferred. Production publication remains separately gated. Next: define the concrete editorial workflow and state transitions. Documentation-only; no runtime tests apply. PR #1 remains open.
