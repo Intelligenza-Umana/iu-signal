@@ -19,3 +19,6 @@ Founder selected C: event-based grouping with claim-level evidence. Recorded ADR
 
 ## Product decision 006
 Founder selected C: optional, modular and replaceable AI, with a manual editorial path and human authority. Recorded ADR-006 and aligned product brief, design, verification and decision index. Provider interface, fallback UX, cost controls, architecture and detailed permissions remain open. Next: define publication policy for incomplete or contradictory evidence. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 007
+Founder selected C: risk-proportionate publication with explicit uncertainty and mandatory human approval. Recorded ADR-007 and aligned product brief, design, verification and decision index. Claim status taxonomy, evidence criteria, risk matrix and review thresholds remain open. Next: define editorial roles and approval authority. Documentation-only; no runtime tests apply. PR #1 remains open.
