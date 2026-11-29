@@ -8,6 +8,8 @@ SIGNAL combines a reusable editorial platform and a public information portal, i
 
 The platform is intended to be extensible across information categories; IU's initial public portal focuses on science and technology. See [editorial scope](docs/decisions/ADR-002-editorial-scope.md).
 
+The portal serves readers at different levels of expertise, with accessible explanations, technical depth and inspectable evidence. See [audience decision](docs/decisions/ADR-003-audience-and-reading-levels.md).
+
 **Status: early exploration / documentation only.** No application, API, deployment or release exists yet. The initial direction is agreed; detailed requirements and architecture are open to discussion.
 
 ## Start here
