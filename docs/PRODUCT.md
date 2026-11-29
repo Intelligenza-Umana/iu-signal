@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI and risk-proportionate publication accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication and strict separation of duties accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -26,13 +26,16 @@ AI assistance is optional and replaceable; the core editorial workflow has a man
 ## Publication and uncertainty (accepted)
 Publication eligibility depends on the nature of the claim, available evidence and potential harm. Uncertainty must be disclosed where publication is permitted; disclosure alone does not justify every publication. Higher-risk claims may require stronger evidence or be withheld. Authorized human approval remains mandatory. Exact risk rules and assessment statuses are open. See [ADR-007](decisions/ADR-007-risk-proportionate-publication.md).
 
+## Editorial authority (accepted)
+Distinct editorial responsibilities are assigned to different people. Drafting/editing, evidence review and publication authorization cannot be combined in one operator. Missing required participants prevent publication; administrators and AI cannot bypass the editorial gates. Exact roles and permission rules remain open. See [ADR-008](decisions/ADR-008-separation-of-duties.md).
+
 ## Proposed workflow
-Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → group event candidates and identify claims manually or with assistance → analyze evidence manually or with AI assistance → human editorial review → publish or reject → correct or retract with history.
+Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → group event candidates and identify claims manually or with assistance → analyze evidence manually or with AI assistance → independent human evidence review → separate human publication authorization or rejection → authorized publication → correct or retract with history.
 
 The approved direction is deterministic software for enforceable rules, optional AI assistance where useful, and explicit human judgment before consequential editorial decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
 
 ## First vertical slice (proposal)
-A synthetic or appropriately licensed source set on one technical topic; ingest two overlapping reports, record their provenance, surface a contradiction, prepare a draft and require an authorized editor to approve or reject it before publication.
+A synthetic or appropriately licensed source set on one technical topic; ingest two overlapping reports, record their provenance, surface a contradiction, prepare a draft and require a distinct reviewer to review the draft and a separate authorized publisher to authorize publication or reject it. A synthetic test may exercise the roles without claiming real independent review.
 
 ## Example scenarios (proposed)
 - Two feeds report the same event: preserve both source references and identify a duplicate candidate.
@@ -47,7 +50,7 @@ No general-purpose news coverage, autonomous publication, guaranteed truth, unau
 - Which representative reader cohort and topic should the first prototype cover?
 - Which specific sources and acquisition methods are permitted, and how should authorization, source terms, attribution and revocation be managed?
 - What constitutes independent evidence, a duplicate, a contradiction or an acceptable editorial decision?
-- Who may review, publish, correct and retract? What happens when no reviewer is available?
+- How should the distinct roles and permissions be assigned, including source authorization, corrections, retractions and unavailable reviewers?
 - Which information is public, retained, or deleted?
 
 Validate user need and existing alternatives before expanding scope. Record answers as decisions; do not treat these examples as approved contracts.
