@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication, strict separation of duties, parallel prototype/community strategy, vertical MVP scope, strict editorial state machine and conditional revisions accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication, strict separation of duties, parallel prototype/community strategy, vertical MVP scope, strict editorial state machine, conditional revisions and hybrid change validation accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -41,7 +41,7 @@ The approved direction is deterministic software for enforceable rules, optional
 A strict state machine governs editorial transitions. Each transition requires an allowed current state, authorized actor and satisfied business conditions, with traceable decisions. Invalid transitions must not modify state. The exact states, transition graph and approval scope remain open. Configurable workflows are outside the MVP. See [ADR-011](decisions/ADR-011-editorial-state-machine.md).
 
 ## Content revisions (accepted)
-Minor changes may preserve approval under an explicit editorial policy; substantial changes require a new revision and renewed independent review and publication authorization. Exact classification rules, carry-forward authority and audit mechanism remain open. No bypass of editorial gates. See [ADR-012](decisions/ADR-012-conditional-revisions.md).
+Minor changes may preserve approval under an explicit editorial policy; substantial changes require a new revision and renewed independent review and publication authorization. Deterministic eligibility rules, optional AI semantic-change assistance and independent reviewer confirmation govern classification ([ADR-013](decisions/ADR-013-hybrid-change-validation.md)). Exact classification rules, publication authorization for minor changes and audit mechanism remain open. No bypass of editorial gates. See [ADR-012](decisions/ADR-012-conditional-revisions.md).
 
 ## Vertical MVP scope (accepted)
 The first MVP includes a manual editorial workflow, event/claim and evidence management, separated roles, review, demonstrative publication, approved-source RSS ingestion and optional AI assistance. Deliver the manual workflow first, then add RSS and one replaceable AI integration. Automatic source discovery, externally offered public APIs and advanced analytics are deferred. Real publication remains separately gated. See [ADR-010](decisions/ADR-010-vertical-mvp.md).
