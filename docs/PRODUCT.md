@@ -1,6 +1,9 @@
 # Product brief
 
-Status: proposed detail, for founder and community review. This is not a requirements baseline.
+Status: product identity accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+
+## Product identity (accepted)
+An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
 
 ## Problem
 Readers and editorial teams need to assess information from multiple sources without treating automated summaries as verified facts.
