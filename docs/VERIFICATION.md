@@ -6,6 +6,7 @@ No application or runnable test suite exists. Use synthetic fixtures before conn
 - Integration tests: persistence, atomic transitions, retries, rollback and idempotency; authorize before reading or writing.
 - AI boundary: malformed, unsupported, unavailable or adversarial input/output cannot bypass deterministic rules or human review. Propose a manual end-to-end case without AI credentials, an assisted case, and provider timeout/failure cases with equivalent human publication gates (ADR-006).
 - Workflow tests: unauthorized approval denied; rejected and pending items cannot be published or executed; changes to approved evidence require appropriate re-review.
+- Editorial policy: propose cases for disclosed low-risk uncertainty, withholding high-risk unsupported claims, accurately reported disagreements and refuted claims, and changed evidence requiring reassessment. Check consistency of caveats across headlines and reading layers (ADR-007).
 - Accessibility: keyboard-only use, clear labels and focus, error messages, contrast and responsive behavior; test when UI exists.
 - Security: threat model, dependency review, data minimization, secret handling and private reporting. High-risk changes need independent review before stable release.
 - Performance: baseline representative data sizes and timings before targets are set.
