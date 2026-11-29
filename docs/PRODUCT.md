@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication and strict separation of duties accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience, hybrid source acquisition, event/claim information model, optional AI, risk-proportionate publication strict separation of duties and parallel prototype/community strategy accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -28,6 +28,9 @@ Publication eligibility depends on the nature of the claim, available evidence a
 
 ## Editorial authority (accepted)
 Distinct editorial responsibilities are assigned to different people. Drafting/editing, evidence review and publication authorization cannot be combined in one operator. Missing required participants prevent publication; administrators and AI cannot bypass the editorial gates. Exact roles and permission rules remain open. See [ADR-008](decisions/ADR-008-separation-of-duties.md).
+
+## Launch strategy (accepted)
+Prototype development and voluntary community formation advance in parallel. Synthetic non-public testing may exercise the editorial roles, but real publication requires distinct authorized people and reviewed editorial and technical readiness. Development contributions do not automatically grant editorial roles. Exact staffing and launch criteria remain open. See [ADR-009](decisions/ADR-009-parallel-prototype-and-community.md).
 
 ## Proposed workflow
 Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → group event candidates and identify claims manually or with assistance → analyze evidence manually or with AI assistance → independent human evidence review → separate human publication authorization or rejection → authorized publication → correct or retract with history.
