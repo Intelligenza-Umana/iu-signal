@@ -14,6 +14,8 @@ Risk-proportionate publication is an accepted product requirement ([ADR-007](dec
 
 Strict separation of editorial duties is an accepted requirement ([ADR-008](decisions/ADR-008-separation-of-duties.md)). Drafting, review and publication authorization must be performed by distinct people; account separation alone does not prove distinct identities. Design role assignment, workflow authorization and prevention of administrator bypass. Missing required participants block real publication. Exact permission matrix and identity assurance remain open.
 
+A strict editorial state machine is accepted ([ADR-011](decisions/ADR-011-editorial-state-machine.md)). Enforce transition guards, permissions and separation of duties on the backend, with atomic state changes and traceable decisions. Design the precise state graph, revision/approval scope, concurrency controls and rejection/correction paths before implementation. No library or persistence design selected.
+
 Risks: Copyright and source terms; false claims; prompt injection in source text; personally identifiable data; reviewer bias; stale evidence; unauthorized publication. Treat external content as untrusted data and never as executable instructions.
 
 Before implementation, document API inputs/errors, idempotency, concurrency, persistence migrations and rollback, accessibility, threat model, privacy and retention. Use [decision template](decisions/TEMPLATE.md) to record trade-offs and approval.
