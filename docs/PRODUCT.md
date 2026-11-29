@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity and initial editorial scope accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope and multi-level audience accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -11,8 +11,8 @@ The platform is intended to support different information categories over time. 
 ## Problem
 Readers and editorial teams need to assess information from multiple sources without treating automated summaries as verified facts.
 
-## Audience
-Potential users: readers of technical and scientific news, editors and researchers. The primary audience is still to be selected.
+## Audience (accepted)
+The public portal serves readers with different levels of expertise, combining accessible explanations, technical depth and inspectable evidence. Proposed reading layers: Summary, Deep dive and Evidence. Editorial users include editors and researchers; precise personas and first prototype cohort remain open. See [ADR-003](decisions/ADR-003-audience-and-reading-levels.md).
 
 ## Proposed workflow
 Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → optionally analyze evidence with AI → human editorial review → publish or reject → correct or retract with history.
@@ -32,7 +32,7 @@ A synthetic or appropriately licensed source set on one technical topic; ingest 
 No general-purpose news coverage, autonomous publication, guaranteed truth, unauthorized scraping, or redistribution of third-party articles in the first experiment.
 
 ## Questions for the founder
-- Who is the first intended reader, and which topic should the prototype cover?
+- Which representative reader cohort and topic should the first prototype cover?
 - What sources are permitted and how are their terms and attribution recorded?
 - What constitutes independent evidence, a duplicate, a contradiction or an acceptable editorial decision?
 - Who may review, publish, correct and retract? What happens when no reviewer is available?
