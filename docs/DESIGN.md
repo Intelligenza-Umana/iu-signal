@@ -1,6 +1,6 @@
 # Domain and architecture exploration
 
-Status: open, no implementation contract.
+Status: open, no implementation contract. See [initial comparative architecture research](ARCHITECTURE_RESEARCH.md) for existing systems, patterns and architecture candidates; no architecture selected.
 
 Candidate domain vocabulary: SourceCandidate, SourceAuthorization, Source, SourceItem, EventCandidate, Claim, Evidence, AnalysisRun, EditorialReview, PublicationRevision. These are discussion terms, not approved entities, tables or classes.
 
@@ -16,7 +16,7 @@ Strict separation of editorial duties is an accepted requirement ([ADR-008](deci
 
 A strict editorial state machine is accepted ([ADR-011](decisions/ADR-011-editorial-state-machine.md)). Enforce transition guards, permissions and separation of duties on the backend, with atomic state changes and traceable decisions. Design the precise state graph, revision/approval scope, concurrency controls and rejection/correction paths before implementation. No library or persistence design selected.
 
-Conditional revisions are accepted ([ADR-012](decisions/ADR-012-conditional-revisions.md)). Design explicit minor/material change classification, traceable approval carry-forward, invalidation of material changes and preservation of reviewed content history. Exact classification authority, revision model, risk restrictions and abbreviated review requirements remain open.
+Conditional revisions are accepted ([ADR-012](decisions/ADR-012-conditional-revisions.md)). Design explicit minor/material change classification, traceable approval carry-forward, invalidation of material changes and preservation of reviewed content history. Deterministic eligibility rules, optional AI and independent reviewer confirmation are accepted ([ADR-013](decisions/ADR-013-hybrid-change-validation.md)); exact criteria, revision model, risk restrictions and abbreviated publication authorization remain open.
 
 Risks: Copyright and source terms; false claims; prompt injection in source text; personally identifiable data; reviewer bias; stale evidence; unauthorized publication. Treat external content as untrusted data and never as executable instructions.
 
