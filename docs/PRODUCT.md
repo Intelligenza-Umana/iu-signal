@@ -1,0 +1,35 @@
+# Product brief
+
+Status: proposed detail, for founder and community review. This is not a requirements baseline.
+
+## Problem
+Readers and editorial teams need to assess information from multiple sources without treating automated summaries as verified facts.
+
+## Audience
+Potential users: readers of technical and scientific news, editors and researchers. The primary audience is still to be selected.
+
+## Proposed workflow
+Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → optionally analyze evidence with AI → human editorial review → publish or reject → correct or retract with history.
+
+The approved direction is deterministic software for enforceable rules, AI assistance where useful, and explicit human judgment after AI analysis before consequential decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
+
+## First vertical slice (proposal)
+A synthetic or appropriately licensed source set on one technical topic; ingest two overlapping reports, record their provenance, surface a contradiction, prepare a draft and require an authorized editor to approve or reject it before publication.
+
+## Example scenarios (proposed)
+- Two feeds report the same event: preserve both source references and identify a duplicate candidate.
+- Sources disagree: surface the disagreement and require review, not a fabricated consensus.
+- AI is unavailable or cites an unsupported claim: hold or route to manual review; never bypass approval.
+- An approved item is corrected: retain its previous revision and the reason for correction.
+
+## Initial non-goals (proposed)
+No general-purpose news coverage, autonomous publication, guaranteed truth, unauthorized scraping, or redistribution of third-party articles in the first experiment.
+
+## Questions for the founder
+- Who is the first intended reader, and which topic should the prototype cover?
+- What sources are permitted and how are their terms and attribution recorded?
+- What constitutes independent evidence, a duplicate, a contradiction or an acceptable editorial decision?
+- Who may review, publish, correct and retract? What happens when no reviewer is available?
+- Which information is public, retained, or deleted?
+
+Validate user need and existing alternatives before expanding scope. Record answers as decisions; do not treat these examples as approved contracts.
