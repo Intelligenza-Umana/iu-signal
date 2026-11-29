@@ -8,6 +8,7 @@
 | CONTRIBUTING.md / SECURITY.md | Contribution and reporting rules |
 | docs/PRODUCT.md | Problem, scope, use cases and questions |
 | docs/DESIGN.md | Candidate domain and architecture |
+| docs/ARCHITECTURE_RESEARCH.md | Preliminary sector research and architecture alternatives |
 | docs/ROADMAP.md | Milestones and candidate tasks |
 | docs/VERIFICATION.md | Proposed test strategy |
 | docs/decisions/ | Decision history and template |
