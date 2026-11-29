@@ -20,6 +20,8 @@ M3a–M3c define the accepted vertical MVP scope ([ADR-010](decisions/ADR-010-ve
 Per [ADR-009](decisions/ADR-009-parallel-prototype-and-community.md), seek voluntary collaborators during discovery and prototype development. Establish onboarding and role requirements before assigning editorial authority. No participants or launch dates are confirmed. A software prototype or release is not permission to publish real editorial content.
 
 ## Candidate contribution tasks (not yet filed)
+- Evaluate existing newsroom/CMS extensions against Q1–Q4 in [architecture research](ARCHITECTURE_RESEARCH.md), with pinned versions, synthetic inputs and observed results.
+- Investigate an independent core vs a CMS publication adapter; document authorization and consistency trade-offs.
 - Compare two candidate permitted data sources and document their limits.
 - Create synthetic overlapping and contradictory source fixtures.
 - Draft review acceptance and rejection scenarios.
