@@ -11,4 +11,6 @@ No application or runnable test suite exists. Use synthetic fixtures before conn
 - Security: threat model, dependency review, data minimization, secret handling and private reporting. High-risk changes need independent review before stable release.
 - Performance: baseline representative data sizes and timings before targets are set.
 
+Keep isolated prototype evidence distinct from live editorial readiness (ADR-009). Test that synthetic actors and missing production roles cannot authorize real publication. Before live launch, review actual distinct role assignments, editorial policy and technical/security evidence; simulated accounts are not independent human approval.
+
 Record actual evidence and gaps. No metrics, coverage or reliability are claimed yet.
