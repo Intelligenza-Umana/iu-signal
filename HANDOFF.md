@@ -31,3 +31,6 @@ Founder selected C: parallel prototype development and voluntary community forma
 
 ## Product decision 010
 Founder selected B: incremental vertical MVP, starting with the manual workflow and adding approved-source RSS and optional AI integration. Recorded ADR-010 and aligned product brief, roadmap, verification and decision index. Automatic source discovery, public external API and advanced analytics deferred. Production publication remains separately gated. Next: define the concrete editorial workflow and state transitions. Documentation-only; no runtime tests apply. PR #1 remains open.
+
+## Product decision 011
+Founder selected B: strict editorial state machine with guarded, authorized, auditable transitions. Recorded ADR-011 and aligned product brief, design, verification and decision index. Exact state graph, revision scope, approval invalidation, concurrency and implementation remain open. Next: define revision and approval binding. Documentation-only; no runtime tests apply. PR #1 remains open.
