@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product identity, initial editorial scope, multi-level audience and hybrid source acquisition accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
+Status: product identity, initial editorial scope, multi-level audience hybrid source acquisition and event/claim information model accepted; remaining detail proposed for founder and community review. This is not a complete requirements baseline.
 
 ## Product identity (accepted)
 An independent, reusable editorial platform with IU's own public information portal as its first concrete implementation. See [ADR-001](decisions/ADR-001-product-identity.md).
@@ -17,8 +17,11 @@ The public portal serves readers with different levels of expertise, combining a
 ## Source acquisition (accepted)
 Routine acquisition uses human-authorized sources. Automated discovery may propose new sources, but they require independent human authorization before entering the ingestion pipeline. Source approval is not content approval. Candidate acquisition methods and detailed policies remain open. See [ADR-004](decisions/ADR-004-source-acquisition.md).
 
+## Information model (accepted)
+Group related source items by event and distinguish the individual claims and relevant evidence. Preserve provenance and disagreements; grouping and claim extraction do not constitute verification. The status vocabulary, grouping rules and evidence criteria remain open. See [ADR-005](decisions/ADR-005-event-and-claim-model.md).
+
 ## Proposed workflow
-Acquire permitted source metadata → normalize and deduplicate → apply deterministic filters → optionally analyze evidence with AI → human editorial review → publish or reject → correct or retract with history.
+Acquire permitted source metadata → normalize and deduplicate → group event candidates and identify claims → apply deterministic filters → optionally analyze evidence with AI → human editorial review → publish or reject → correct or retract with history.
 
 The approved direction is deterministic software for enforceable rules, AI assistance where useful, and explicit human judgment after AI analysis before consequential decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
 
