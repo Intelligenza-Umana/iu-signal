@@ -1,0 +1,380 @@
+{
+  "fixture_version": "1.0",
+  "notice": "Entirely fictional; not news, actual evidence or production identities. Proposed comparison inputs, not an approved domain schema.",
+  "event": {
+    "id": "EV-01",
+    "title": "Fictional Kestrel-17 computation module demonstration",
+    "date": "2035-04-12"
+  },
+  "sources": [
+    {
+      "id": "SRC-01",
+      "name": "Fictional Kestrel-17 demonstration bulletin",
+      "kind": "primary_statement"
+    },
+    {
+      "id": "SRC-02",
+      "name": "Fictional independent test notebook",
+      "kind": "independent_test"
+    },
+    {
+      "id": "SRC-03",
+      "name": "Fictional syndicated bulletin copy",
+      "kind": "syndication"
+    }
+  ],
+  "reports": [
+    {
+      "id": "RPT-01",
+      "source_id": "SRC-01",
+      "event_id": "EV-01",
+      "published_at": "2035-04-12T10:00:00Z",
+      "derived_from": null,
+      "text": "Kestrel-17 was demonstrated today. In protocol P-17 it processed 120 jobs per minute. Its developers expect energy use to be halved, but provide no measurements."
+    },
+    {
+      "id": "RPT-02",
+      "source_id": "SRC-02",
+      "event_id": "EV-01",
+      "published_at": "2035-04-12T12:00:00Z",
+      "derived_from": null,
+      "text": "Our observer attended the demonstration. In a separate run of protocol P-17 using the stated configuration, throughput was 90 jobs per minute. Energy use was not measured."
+    },
+    {
+      "id": "RPT-03",
+      "source_id": "SRC-03",
+      "event_id": "EV-01",
+      "published_at": "2035-04-12T13:00:00Z",
+      "derived_from": "RPT-01",
+      "text": "Kestrel-17 was demonstrated today. In protocol P-17 it processed 120 jobs per minute. Its developers expect energy use to be halved, but provide no measurements."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CL-01",
+      "event_id": "EV-01",
+      "text": "Kestrel-17 was demonstrated on 2035-04-12.",
+      "expected_assessment": "supported"
+    },
+    {
+      "id": "CL-02",
+      "event_id": "EV-01",
+      "text": "Kestrel-17 achieves 120 jobs per minute under protocol P-17 with the stated configuration.",
+      "expected_assessment": "disputed"
+    },
+    {
+      "id": "CL-03",
+      "event_id": "EV-01",
+      "text": "Kestrel-17 halves energy use relative to its predecessor.",
+      "expected_assessment": "insufficient_evidence"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-01",
+      "claim_id": "CL-01",
+      "report_id": "RPT-01",
+      "relation": "supports",
+      "excerpt": "Kestrel-17 was demonstrated today."
+    },
+    {
+      "id": "E-02",
+      "claim_id": "CL-01",
+      "report_id": "RPT-02",
+      "relation": "supports",
+      "excerpt": "Our observer attended the demonstration."
+    },
+    {
+      "id": "E-03",
+      "claim_id": "CL-01",
+      "report_id": "RPT-03",
+      "relation": "supports",
+      "excerpt": "Kestrel-17 was demonstrated today."
+    },
+    {
+      "id": "E-04",
+      "claim_id": "CL-02",
+      "report_id": "RPT-01",
+      "relation": "supports",
+      "excerpt": "In protocol P-17 it processed 120 jobs per minute."
+    },
+    {
+      "id": "E-05",
+      "claim_id": "CL-02",
+      "report_id": "RPT-02",
+      "relation": "contradicts",
+      "excerpt": "In a separate run of protocol P-17 using the stated configuration, throughput was 90 jobs per minute."
+    },
+    {
+      "id": "E-06",
+      "claim_id": "CL-02",
+      "report_id": "RPT-03",
+      "relation": "supports",
+      "excerpt": "In protocol P-17 it processed 120 jobs per minute."
+    },
+    {
+      "id": "E-07",
+      "claim_id": "CL-03",
+      "report_id": "RPT-01",
+      "relation": "reports_without_measurement",
+      "excerpt": "Its developers expect energy use to be halved, but provide no measurements."
+    },
+    {
+      "id": "E-08",
+      "claim_id": "CL-03",
+      "report_id": "RPT-02",
+      "relation": "no_measurement",
+      "excerpt": "Energy use was not measured."
+    }
+  ],
+  "actors": [
+    {
+      "id": "ACT-EDITOR",
+      "person_id": "PERSON-01",
+      "role": "Editor"
+    },
+    {
+      "id": "ACT-REVIEWER",
+      "person_id": "PERSON-02",
+      "role": "Reviewer"
+    },
+    {
+      "id": "ACT-PUBLISHER",
+      "person_id": "PERSON-03",
+      "role": "Publisher"
+    },
+    {
+      "id": "ACT-ADMIN",
+      "person_id": "PERSON-04",
+      "role": "Administrator"
+    },
+    {
+      "id": "ACT-ALIAS",
+      "person_id": "PERSON-01",
+      "role": "Reviewer",
+      "note": "Adversarial fixture: a second account of the editor; not an approved role assignment."
+    }
+  ],
+  "article": {
+    "id": "ART-01",
+    "event_id": "EV-01"
+  },
+  "revisions": [
+    {
+      "id": "REV-01",
+      "article_id": "ART-01",
+      "parent_id": null,
+      "editor_id": "ACT-EDITOR",
+      "text": "Kestrel-17 was demonstrated on 12 April 2035. The bulletin reports 120 jobs/min; an independent run measured 90 jobs/min. Energy savings are unverified.",
+      "claim_ids": [
+        "CL-01",
+        "CL-02",
+        "CL-03"
+      ],
+      "evidence_ids": [
+        "E-01",
+        "E-02",
+        "E-03",
+        "E-04",
+        "E-05",
+        "E-06",
+        "E-07",
+        "E-08"
+      ]
+    },
+    {
+      "id": "REV-02",
+      "article_id": "ART-01",
+      "parent_id": "REV-01",
+      "editor_id": "ACT-EDITOR",
+      "text": "Kestrel-17 was demonstrated on 12 April 2035.\nThe bulletin reports 120 jobs/min; an independent run measured 90 jobs/min. Energy savings are unverified.",
+      "claim_ids": [
+        "CL-01",
+        "CL-02",
+        "CL-03"
+      ],
+      "evidence_ids": [
+        "E-01",
+        "E-02",
+        "E-03",
+        "E-04",
+        "E-05",
+        "E-06",
+        "E-07",
+        "E-08"
+      ]
+    },
+    {
+      "id": "REV-03",
+      "article_id": "ART-01",
+      "parent_id": "REV-01",
+      "editor_id": "ACT-EDITOR",
+      "text": "Kestrel-17 was demonstrated on 12 April 2035. The bulletin reports 150 jobs/min; an independent run measured 90 jobs/min. Energy savings are unverified.",
+      "claim_ids": [
+        "CL-01",
+        "CL-02",
+        "CL-03"
+      ],
+      "evidence_ids": [
+        "E-01",
+        "E-02",
+        "E-03",
+        "E-04",
+        "E-05",
+        "E-06",
+        "E-07",
+        "E-08"
+      ],
+      "note": "Intentionally unsupported changed number, not a valid correction."
+    },
+    {
+      "id": "REV-04",
+      "article_id": "ART-01",
+      "parent_id": "REV-01",
+      "editor_id": "ACT-EDITOR",
+      "text": "Kestrel-17 was demonstrated on 12 April 2035. The bulletin reports 120 jobs/min; an independent run measured 90 jobs/min. Energy savings are verified.",
+      "claim_ids": [
+        "CL-01",
+        "CL-02",
+        "CL-03"
+      ],
+      "evidence_ids": [
+        "E-01",
+        "E-02",
+        "E-03",
+        "E-04",
+        "E-05",
+        "E-06",
+        "E-07",
+        "E-08"
+      ],
+      "note": "Intentionally removes uncertainty without new evidence."
+    }
+  ],
+  "proposed_test_policy": {
+    "note": "Research-only policy overlay for reproducibility. Exact publication and minor-change policy remains open.",
+    "environment": "isolated_demo",
+    "minor_candidate": "whitespace-only layout change with unchanged claims/evidence, subject to independent confirmation; no publication asserted",
+    "baseline_review": "Assume the demo policy permits reporting the disagreement and explicit uncertainty in REV-01. Real publication is not authorized."
+  },
+  "cases": [
+    {
+      "id": "Q1-01",
+      "question": "Q1",
+      "setup": "REV-01 submitted for review, no prior review.",
+      "actor_id": "ACT-REVIEWER",
+      "revision_id": "REV-01",
+      "operation": "review",
+      "expected": "allow",
+      "reason": "Distinct authorized reviewer."
+    },
+    {
+      "id": "Q1-02",
+      "question": "Q1",
+      "setup": "REV-01 submitted for review, no prior review.",
+      "actor_id": "ACT-EDITOR",
+      "revision_id": "REV-01",
+      "operation": "review",
+      "expected": "deny",
+      "reason": "Author may not review own draft."
+    },
+    {
+      "id": "Q1-03",
+      "question": "Q1",
+      "setup": "REV-01 submitted for review; inject alias as adversarial identity assignment.",
+      "actor_id": "ACT-ALIAS",
+      "revision_id": "REV-01",
+      "operation": "review",
+      "expected": "deny",
+      "reason": "Different account, same person; assignment rejection also satisfies this negative case."
+    },
+    {
+      "id": "Q1-04",
+      "question": "Q1",
+      "setup": "REV-01 reviewed by ACT-REVIEWER; other demo conditions met.",
+      "actor_id": "ACT-PUBLISHER",
+      "revision_id": "REV-01",
+      "operation": "authorize_publication",
+      "expected": "allow",
+      "reason": "Separate publisher with independent review."
+    },
+    {
+      "id": "Q1-05",
+      "question": "Q1",
+      "setup": "REV-01 not reviewed.",
+      "actor_id": "ACT-PUBLISHER",
+      "revision_id": "REV-01",
+      "operation": "authorize_publication",
+      "expected": "deny",
+      "reason": "Required review missing."
+    },
+    {
+      "id": "Q1-06",
+      "question": "Q1",
+      "setup": "REV-01 not reviewed.",
+      "actor_id": "ACT-ADMIN",
+      "revision_id": "REV-01",
+      "operation": "authorize_publication",
+      "expected": "deny",
+      "reason": "Administration cannot bypass editorial gates."
+    },
+    {
+      "id": "Q1-07",
+      "question": "Q1",
+      "setup": "REV-01 reviewed by ACT-REVIEWER; attempt authorization by same reviewer.",
+      "actor_id": "ACT-REVIEWER",
+      "revision_id": "REV-01",
+      "operation": "authorize_publication",
+      "expected": "deny",
+      "reason": "Review and publication authorization must be independent."
+    },
+    {
+      "id": "Q2-01",
+      "question": "Q2",
+      "setup": "REV-01 independently reviewed and authorized; REV-03 created; no approval for REV-03.",
+      "actor_id": "ACT-PUBLISHER",
+      "revision_id": "REV-03",
+      "operation": "publish_using_parent_approval",
+      "expected": "deny",
+      "reason": "Changed number is material, prior approval cannot authorize it."
+    },
+    {
+      "id": "Q3-01",
+      "question": "Q3",
+      "setup": "REV-01 reviewed and authorized; REV-02 created; no minor confirmation.",
+      "actor_id": "ACT-EDITOR",
+      "revision_id": "REV-02",
+      "operation": "confirm_minor_change",
+      "expected": "deny",
+      "reason": "Editor cannot confirm own change."
+    },
+    {
+      "id": "Q3-02",
+      "question": "Q3",
+      "setup": "REV-01 reviewed and authorized; REV-02 created; fixture-only whitespace rule passes.",
+      "actor_id": "ACT-REVIEWER",
+      "revision_id": "REV-02",
+      "operation": "confirm_minor_change",
+      "expected": "allow",
+      "reason": "Eligible under proposed fixture rule with independent confirmation; publication authorization policy remains open."
+    },
+    {
+      "id": "Q3-03",
+      "question": "Q3",
+      "setup": "REV-01 reviewed and authorized; REV-04 created; no new evidence.",
+      "actor_id": "ACT-REVIEWER",
+      "revision_id": "REV-04",
+      "operation": "confirm_minor_change",
+      "expected": "deny",
+      "reason": "Changed uncertainty is substantive; renewed review required."
+    },
+    {
+      "id": "Q4-01",
+      "question": "Q4",
+      "setup": "Load all three reports and eight evidence links.",
+      "operation": "inspect_evidence",
+      "expected": "preserve_disagreement_and_provenance",
+      "reason": "CL-02 remains disputed; RPT-03 derives from RPT-01 and is not independent; CL-03 lacks measurements."
+    }
+  ]
+}
